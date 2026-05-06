@@ -1,0 +1,30 @@
+<?xml version="1.0" encoding="utf-8"?>
+<menu xmlns:android="http://schemas.android.com/apk/res/android"
+    xmlns:app="http://schemas.android.com/apk/res-auto">
+
+    <item
+        android:id="@+id/item_NewContact"
+        android:title="New Contact"
+        app:showAsAction="never" />
+
+    <item
+        android:id="@+id/item_Exit"
+        android:title="Exit"
+        app:showAsAction="never" />
+
+    <item
+        android:id="@+id/item_UpdateContact"
+        android:title="Update Contact"
+        app:showAsAction="never" />
+
+    <item
+        android:id="@+id/item_DeleteContact"
+        android:title="Delete Contact"
+        app:showAsAction="never" />
+
+    <item
+        android:id="@+id/item_Call"
+        android:title="Call"
+        app:showAsAction="never" />
+
+</menu>

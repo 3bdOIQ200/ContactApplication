@@ -1,0 +1,24 @@
+com.example.contactapplication
+color black
+color white
+id btn_Add
+id btn_Update
+id et_Name
+id et_Phone
+id et_UpdateName
+id et_UpdatePhone
+id item_Call
+id item_DeleteContact
+id item_Exit
+id item_NewContact
+id item_UpdateContact
+id lv_Contacts
+layout activity_main
+layout activity_new_contact
+layout activity_update_contact
+menu option_menu
+string app_name
+style Base_Theme_ContactApplication
+style Theme_ContactApplication
+xml backup_rules
+xml data_extraction_rules

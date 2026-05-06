@@ -1,0 +1,310 @@
+-- Merging decision tree log ---
+manifest
+ADDED from /home/booda/Documents/HW6_ContactApplication/app/src/main/AndroidManifest.xml:2:1-29:12
+INJECTED from /home/booda/Documents/HW6_ContactApplication/app/src/main/AndroidManifest.xml:2:1-29:12
+INJECTED from /home/booda/Documents/HW6_ContactApplication/app/src/main/AndroidManifest.xml:2:1-29:12
+INJECTED from /home/booda/Documents/HW6_ContactApplication/app/src/main/AndroidManifest.xml:2:1-29:12
+MERGED from [com.google.android.material:material:1.13.0] /home/booda/.gradle/caches/9.4.1/transforms/d03a79f71f31a2b5a989a9559aa2787e/transformed/material-1.13.0/AndroidManifest.xml:17:1-24:12
+MERGED from [androidx.constraintlayout:constraintlayout:2.2.1] /home/booda/.gradle/caches/9.4.1/transforms/15a78bed6fa7c53f044d27fd32f4d350/transformed/constraintlayout-2.2.1/AndroidManifest.xml:2:1-9:12
+MERGED from [androidx.appcompat:appcompat-resources:1.7.1] /home/booda/.gradle/caches/9.4.1/transforms/df802632b5048b3682f53199dcce953a/transformed/appcompat-resources-1.7.1/AndroidManifest.xml:2:1-7:12
+MERGED from [androidx.appcompat:appcompat:1.7.1] /home/booda/.gradle/caches/9.4.1/transforms/1507fda403605e4031d86af2af8ca2bb/transformed/appcompat-1.7.1/AndroidManifest.xml:2:1-7:12
+MERGED from [androidx.viewpager2:viewpager2:1.0.0] /home/booda/.gradle/caches/9.4.1/transforms/0910e036fd602db12af8fc221e72f221/transformed/viewpager2-1.0.0/AndroidManifest.xml:17:1-24:12
+MERGED from [androidx.fragment:fragment:1.5.4] /home/booda/.gradle/caches/9.4.1/transforms/e32b6d8301b7eec85004b27454a8ffde/transformed/fragment-1.5.4/AndroidManifest.xml:17:1-24:12
+MERGED from [androidx.activity:activity:1.13.0] /home/booda/.gradle/caches/9.4.1/transforms/be4937fd0c8c9f7d90d32a01af317a28/transformed/activity-1.13.0/AndroidManifest.xml:17:1-22:12
+MERGED from [androidx.emoji2:emoji2-views-helper:1.3.0] /home/booda/.gradle/caches/9.4.1/transforms/ef90ff6507b5482e92b7155bcdbb2b6b/transformed/emoji2-views-helper-1.3.0/AndroidManifest.xml:2:1-7:12
+MERGED from [androidx.emoji2:emoji2:1.3.0] /home/booda/.gradle/caches/9.4.1/transforms/d60973033b5b76e692ec7896075f8d6e/transformed/emoji2-1.3.0/AndroidManifest.xml:17:1-35:12
+MERGED from [androidx.drawerlayout:drawerlayout:1.1.1] /home/booda/.gradle/caches/9.4.1/transforms/8126cd17ccbf2ad3307ac8e4489011da/transformed/drawerlayout-1.1.1/AndroidManifest.xml:17:1-24:12
+MERGED from [androidx.coordinatorlayout:coordinatorlayout:1.1.0] /home/booda/.gradle/caches/9.4.1/transforms/f938b2b5c93e64bf8e2aba1440547f19/transformed/coordinatorlayout-1.1.0/AndroidManifest.xml:17:1-24:12
+MERGED from [androidx.transition:transition:1.5.0] /home/booda/.gradle/caches/9.4.1/transforms/ad6ce655406de6d1ecd4cf13c8da5240/transformed/transition-1.5.0/AndroidManifest.xml:2:1-7:12
+MERGED from [androidx.dynamicanimation:dynamicanimation:1.1.0] /home/booda/.gradle/caches/9.4.1/transforms/0fcb28f563ac9e58a75ee212a02d9548/transformed/dynamicanimation-1.1.0/AndroidManifest.xml:2:1-7:12
+MERGED from [androidx.recyclerview:recyclerview:1.2.1] /home/booda/.gradle/caches/9.4.1/transforms/f79f38b3b7c7f05686368a008a24e04e/transformed/recyclerview-1.2.1/AndroidManifest.xml:17:1-24:12
+MERGED from [androidx.vectordrawable:vectordrawable-animated:1.1.0] /home/booda/.gradle/caches/9.4.1/transforms/5798ddb3112f2bb5a788ea68b9092722/transformed/vectordrawable-animated-1.1.0/AndroidManifest.xml:17:1-24:12
+MERGED from [androidx.vectordrawable:vectordrawable:1.1.0] /home/booda/.gradle/caches/9.4.1/transforms/1287087ec7a95bf0a777435b880ae816/transformed/vectordrawable-1.1.0/AndroidManifest.xml:17:1-24:12
+MERGED from [androidx.loader:loader:1.0.0] /home/booda/.gradle/caches/9.4.1/transforms/d6fcab0f6da2b73fafd9e93e132f14e9/transformed/loader-1.0.0/AndroidManifest.xml:17:1-22:12
+MERGED from [androidx.viewpager:viewpager:1.0.0] /home/booda/.gradle/caches/9.4.1/transforms/fae8401b44fcff7062904d57634b41ea/transformed/viewpager-1.0.0/AndroidManifest.xml:17:1-22:12
+MERGED from [androidx.customview:customview:1.1.0] /home/booda/.gradle/caches/9.4.1/transforms/74a1c2cd02943b93af119719345907fc/transformed/customview-1.1.0/AndroidManifest.xml:17:1-24:12
+MERGED from [androidx.core:core:1.18.0] /home/booda/.gradle/caches/9.4.1/transforms/1bc6b5bd0762facdd86befd8be7bf5fb/transformed/core-1.18.0/AndroidManifest.xml:17:1-30:12
+MERGED from [androidx.graphics:graphics-shapes-android:1.0.1] /home/booda/.gradle/caches/9.4.1/transforms/cc41f6f639d9c6a6f765949bcc0b052f/transformed/graphics-shapes-release/AndroidManifest.xml:2:1-7:12
+MERGED from [androidx.savedstate:savedstate:1.2.1] /home/booda/.gradle/caches/9.4.1/transforms/2854e14eb0ba7dc8e0539b706c0a3d3b/transformed/savedstate-1.2.1/AndroidManifest.xml:17:1-22:12
+MERGED from [androidx.lifecycle:lifecycle-livedata:2.6.2] /home/booda/.gradle/caches/9.4.1/transforms/f9be7be85a5155747862286fe19ad183/transformed/lifecycle-livedata-2.6.2/AndroidManifest.xml:17:1-22:12
+MERGED from [androidx.lifecycle:lifecycle-viewmodel:2.6.2] /home/booda/.gradle/caches/9.4.1/transforms/8d008a397ce1b9fd70141bfc8d641a2b/transformed/lifecycle-viewmodel-2.6.2/AndroidManifest.xml:17:1-22:12
+MERGED from [androidx.lifecycle:lifecycle-process:2.6.2] /home/booda/.gradle/caches/9.4.1/transforms/b6a95402dca7ddc42f3e41a6aad11f30/transformed/lifecycle-process-2.6.2/AndroidManifest.xml:17:1-35:12
+MERGED from [androidx.lifecycle:lifecycle-livedata-core:2.6.2] /home/booda/.gradle/caches/9.4.1/transforms/3128a5c94d418be3b41ff4bbcf4c1e5d/transformed/lifecycle-livedata-core-2.6.2/AndroidManifest.xml:17:1-22:12
+MERGED from [androidx.lifecycle:lifecycle-runtime:2.6.2] /home/booda/.gradle/caches/9.4.1/transforms/03ea91384b0eb30d9d16b6dc016c23b8/transformed/lifecycle-runtime-2.6.2/AndroidManifest.xml:2:1-7:12
+MERGED from [androidx.lifecycle:lifecycle-viewmodel-savedstate:2.6.2] /home/booda/.gradle/caches/9.4.1/transforms/1270a70cf1c005d9044dd22acae0478f/transformed/lifecycle-viewmodel-savedstate-2.6.2/AndroidManifest.xml:17:1-22:12
+MERGED from [androidx.core:core-ktx:1.18.0] /home/booda/.gradle/caches/9.4.1/transforms/7401f3c78f924e84bc8b2f9b39ea8410/transformed/core-ktx-1.18.0/AndroidManifest.xml:2:1-7:12
+MERGED from [androidx.navigationevent:navigationevent-android:1.0.0] /home/booda/.gradle/caches/9.4.1/transforms/4cff2077070058c8dd96ccc95531ff31/transformed/navigationevent/AndroidManifest.xml:2:1-7:12
+MERGED from [androidx.core:core-viewtree:1.0.0] /home/booda/.gradle/caches/9.4.1/transforms/be2581f5b71f08d4d29541a824bce2c3/transformed/core-viewtree-1.0.0/AndroidManifest.xml:2:1-7:12
+MERGED from [androidx.annotation:annotation-experimental:1.4.1] /home/booda/.gradle/caches/9.4.1/transforms/cc96acf1359efcf38b019163484c37d8/transformed/annotation-experimental-1.4.1/AndroidManifest.xml:2:1-7:12
+MERGED from [androidx.versionedparcelable:versionedparcelable:1.1.1] /home/booda/.gradle/caches/9.4.1/transforms/5cc184f603cf73e01d96ec700c4146e8/transformed/versionedparcelable-1.1.1/AndroidManifest.xml:17:1-27:12
+MERGED from [androidx.cursoradapter:cursoradapter:1.0.0] /home/booda/.gradle/caches/9.4.1/transforms/bea7e868b1cb5ad507d71272f2e757e1/transformed/cursoradapter-1.0.0/AndroidManifest.xml:17:1-22:12
+MERGED from [androidx.cardview:cardview:1.0.0] /home/booda/.gradle/caches/9.4.1/transforms/aab14aa2cc6f8e1080c4c1110a4e273b/transformed/cardview-1.0.0/AndroidManifest.xml:17:1-22:12
+MERGED from [androidx.profileinstaller:profileinstaller:1.4.0] /home/booda/.gradle/caches/9.4.1/transforms/633e6460ada7db6befadd641088ef5f8/transformed/profileinstaller-1.4.0/AndroidManifest.xml:17:1-55:12
+MERGED from [androidx.startup:startup-runtime:1.1.1] /home/booda/.gradle/caches/9.4.1/transforms/a2827008119d024f41b4769251f6e43f/transformed/startup-runtime-1.1.1/AndroidManifest.xml:17:1-33:12
+MERGED from [androidx.tracing:tracing:1.2.0] /home/booda/.gradle/caches/9.4.1/transforms/b6ca684186938dd0119dcd9e07de4191/transformed/tracing-1.2.0/AndroidManifest.xml:17:1-22:12
+MERGED from [androidx.interpolator:interpolator:1.0.0] /home/booda/.gradle/caches/9.4.1/transforms/7edd9203a1409361c27f786641b04ab8/transformed/interpolator-1.0.0/AndroidManifest.xml:17:1-22:12
+MERGED from [androidx.arch.core:core-runtime:2.2.0] /home/booda/.gradle/caches/9.4.1/transforms/9536ca92386409f0d18b6725a6616fb5/transformed/core-runtime-2.2.0/AndroidManifest.xml:17:1-22:12
+MERGED from [androidx.compose.runtime:runtime-annotation-android:1.9.0] /home/booda/.gradle/caches/9.4.1/transforms/f26f5ba451f0d0867337e593780c926a/transformed/runtime-annotation/AndroidManifest.xml:2:1-7:12
+	package
+		INJECTED from /home/booda/Documents/HW6_ContactApplication/app/src/main/AndroidManifest.xml
+	android:versionName
+		INJECTED from /home/booda/Documents/HW6_ContactApplication/app/src/main/AndroidManifest.xml
+	xmlns:tools
+		ADDED from /home/booda/Documents/HW6_ContactApplication/app/src/main/AndroidManifest.xml:3:5-51
+	android:versionCode
+		INJECTED from /home/booda/Documents/HW6_ContactApplication/app/src/main/AndroidManifest.xml
+	xmlns:android
+		ADDED from /home/booda/Documents/HW6_ContactApplication/app/src/main/AndroidManifest.xml:2:11-69
+uses-permission#android.permission.CALL_PHONE
+ADDED from /home/booda/Documents/HW6_ContactApplication/app/src/main/AndroidManifest.xml:5:5-68
+	android:name
+		ADDED from /home/booda/Documents/HW6_ContactApplication/app/src/main/AndroidManifest.xml:5:22-66
+application
+ADDED from /home/booda/Documents/HW6_ContactApplication/app/src/main/AndroidManifest.xml:7:5-28:19
+INJECTED from /home/booda/Documents/HW6_ContactApplication/app/src/main/AndroidManifest.xml:7:5-28:19
+MERGED from [com.google.android.material:material:1.13.0] /home/booda/.gradle/caches/9.4.1/transforms/d03a79f71f31a2b5a989a9559aa2787e/transformed/material-1.13.0/AndroidManifest.xml:22:5-20
+MERGED from [com.google.android.material:material:1.13.0] /home/booda/.gradle/caches/9.4.1/transforms/d03a79f71f31a2b5a989a9559aa2787e/transformed/material-1.13.0/AndroidManifest.xml:22:5-20
+MERGED from [androidx.constraintlayout:constraintlayout:2.2.1] /home/booda/.gradle/caches/9.4.1/transforms/15a78bed6fa7c53f044d27fd32f4d350/transformed/constraintlayout-2.2.1/AndroidManifest.xml:7:5-20
+MERGED from [androidx.constraintlayout:constraintlayout:2.2.1] /home/booda/.gradle/caches/9.4.1/transforms/15a78bed6fa7c53f044d27fd32f4d350/transformed/constraintlayout-2.2.1/AndroidManifest.xml:7:5-20
+MERGED from [androidx.emoji2:emoji2:1.3.0] /home/booda/.gradle/caches/9.4.1/transforms/d60973033b5b76e692ec7896075f8d6e/transformed/emoji2-1.3.0/AndroidManifest.xml:23:5-33:19
+MERGED from [androidx.emoji2:emoji2:1.3.0] /home/booda/.gradle/caches/9.4.1/transforms/d60973033b5b76e692ec7896075f8d6e/transformed/emoji2-1.3.0/AndroidManifest.xml:23:5-33:19
+MERGED from [androidx.core:core:1.18.0] /home/booda/.gradle/caches/9.4.1/transforms/1bc6b5bd0762facdd86befd8be7bf5fb/transformed/core-1.18.0/AndroidManifest.xml:28:5-89
+MERGED from [androidx.core:core:1.18.0] /home/booda/.gradle/caches/9.4.1/transforms/1bc6b5bd0762facdd86befd8be7bf5fb/transformed/core-1.18.0/AndroidManifest.xml:28:5-89
+MERGED from [androidx.lifecycle:lifecycle-process:2.6.2] /home/booda/.gradle/caches/9.4.1/transforms/b6a95402dca7ddc42f3e41a6aad11f30/transformed/lifecycle-process-2.6.2/AndroidManifest.xml:23:5-33:19
+MERGED from [androidx.lifecycle:lifecycle-process:2.6.2] /home/booda/.gradle/caches/9.4.1/transforms/b6a95402dca7ddc42f3e41a6aad11f30/transformed/lifecycle-process-2.6.2/AndroidManifest.xml:23:5-33:19
+MERGED from [androidx.versionedparcelable:versionedparcelable:1.1.1] /home/booda/.gradle/caches/9.4.1/transforms/5cc184f603cf73e01d96ec700c4146e8/transformed/versionedparcelable-1.1.1/AndroidManifest.xml:24:5-25:19
+MERGED from [androidx.versionedparcelable:versionedparcelable:1.1.1] /home/booda/.gradle/caches/9.4.1/transforms/5cc184f603cf73e01d96ec700c4146e8/transformed/versionedparcelable-1.1.1/AndroidManifest.xml:24:5-25:19
+MERGED from [androidx.profileinstaller:profileinstaller:1.4.0] /home/booda/.gradle/caches/9.4.1/transforms/633e6460ada7db6befadd641088ef5f8/transformed/profileinstaller-1.4.0/AndroidManifest.xml:23:5-53:19
+MERGED from [androidx.profileinstaller:profileinstaller:1.4.0] /home/booda/.gradle/caches/9.4.1/transforms/633e6460ada7db6befadd641088ef5f8/transformed/profileinstaller-1.4.0/AndroidManifest.xml:23:5-53:19
+MERGED from [androidx.startup:startup-runtime:1.1.1] /home/booda/.gradle/caches/9.4.1/transforms/a2827008119d024f41b4769251f6e43f/transformed/startup-runtime-1.1.1/AndroidManifest.xml:25:5-31:19
+MERGED from [androidx.startup:startup-runtime:1.1.1] /home/booda/.gradle/caches/9.4.1/transforms/a2827008119d024f41b4769251f6e43f/transformed/startup-runtime-1.1.1/AndroidManifest.xml:25:5-31:19
+	android:extractNativeLibs
+		INJECTED from /home/booda/Documents/HW6_ContactApplication/app/src/main/AndroidManifest.xml
+	android:appComponentFactory
+		ADDED from [androidx.core:core:1.18.0] /home/booda/.gradle/caches/9.4.1/transforms/1bc6b5bd0762facdd86befd8be7bf5fb/transformed/core-1.18.0/AndroidManifest.xml:28:18-86
+	android:supportsRtl
+		ADDED from /home/booda/Documents/HW6_ContactApplication/app/src/main/AndroidManifest.xml:14:9-35
+	android:label
+		ADDED from /home/booda/Documents/HW6_ContactApplication/app/src/main/AndroidManifest.xml:12:9-41
+	android:fullBackupContent
+		ADDED from /home/booda/Documents/HW6_ContactApplication/app/src/main/AndroidManifest.xml:10:9-54
+	android:roundIcon
+		ADDED from /home/booda/Documents/HW6_ContactApplication/app/src/main/AndroidManifest.xml:13:9-63
+	tools:targetApi
+		ADDED from /home/booda/Documents/HW6_ContactApplication/app/src/main/AndroidManifest.xml:16:9-29
+	android:icon
+		ADDED from /home/booda/Documents/HW6_ContactApplication/app/src/main/AndroidManifest.xml:11:9-58
+	android:allowBackup
+		ADDED from /home/booda/Documents/HW6_ContactApplication/app/src/main/AndroidManifest.xml:8:9-35
+	android:theme
+		ADDED from /home/booda/Documents/HW6_ContactApplication/app/src/main/AndroidManifest.xml:15:9-56
+	android:dataExtractionRules
+		ADDED from /home/booda/Documents/HW6_ContactApplication/app/src/main/AndroidManifest.xml:9:9-65
+activity#com.example.contactapplication.MainActivity
+ADDED from /home/booda/Documents/HW6_ContactApplication/app/src/main/AndroidManifest.xml:18:9-23:20
+	android:exported
+		ADDED from /home/booda/Documents/HW6_ContactApplication/app/src/main/AndroidManifest.xml:18:48-71
+	android:name
+		ADDED from /home/booda/Documents/HW6_ContactApplication/app/src/main/AndroidManifest.xml:18:19-47
+intent-filter#action:name:android.intent.action.MAIN+category:name:android.intent.category.LAUNCHER
+ADDED from /home/booda/Documents/HW6_ContactApplication/app/src/main/AndroidManifest.xml:19:13-22:29
+action#android.intent.action.MAIN
+ADDED from /home/booda/Documents/HW6_ContactApplication/app/src/main/AndroidManifest.xml:20:17-68
+	android:name
+		ADDED from /home/booda/Documents/HW6_ContactApplication/app/src/main/AndroidManifest.xml:20:25-66
+category#android.intent.category.LAUNCHER
+ADDED from /home/booda/Documents/HW6_ContactApplication/app/src/main/AndroidManifest.xml:21:17-76
+	android:name
+		ADDED from /home/booda/Documents/HW6_ContactApplication/app/src/main/AndroidManifest.xml:21:27-74
+activity#com.example.contactapplication.NewContactActivity
+ADDED from /home/booda/Documents/HW6_ContactApplication/app/src/main/AndroidManifest.xml:25:9-80
+	android:exported
+		ADDED from /home/booda/Documents/HW6_ContactApplication/app/src/main/AndroidManifest.xml:25:54-78
+	android:name
+		ADDED from /home/booda/Documents/HW6_ContactApplication/app/src/main/AndroidManifest.xml:25:19-53
+activity#com.example.contactapplication.UpdateContactActivity
+ADDED from /home/booda/Documents/HW6_ContactApplication/app/src/main/AndroidManifest.xml:26:9-83
+	android:exported
+		ADDED from /home/booda/Documents/HW6_ContactApplication/app/src/main/AndroidManifest.xml:26:57-81
+	android:name
+		ADDED from /home/booda/Documents/HW6_ContactApplication/app/src/main/AndroidManifest.xml:26:19-56
+uses-sdk
+INJECTED from /home/booda/Documents/HW6_ContactApplication/app/src/main/AndroidManifest.xml reason: use-sdk injection requested
+INJECTED from /home/booda/Documents/HW6_ContactApplication/app/src/main/AndroidManifest.xml
+INJECTED from /home/booda/Documents/HW6_ContactApplication/app/src/main/AndroidManifest.xml
+MERGED from [com.google.android.material:material:1.13.0] /home/booda/.gradle/caches/9.4.1/transforms/d03a79f71f31a2b5a989a9559aa2787e/transformed/material-1.13.0/AndroidManifest.xml:20:5-44
+MERGED from [com.google.android.material:material:1.13.0] /home/booda/.gradle/caches/9.4.1/transforms/d03a79f71f31a2b5a989a9559aa2787e/transformed/material-1.13.0/AndroidManifest.xml:20:5-44
+MERGED from [androidx.constraintlayout:constraintlayout:2.2.1] /home/booda/.gradle/caches/9.4.1/transforms/15a78bed6fa7c53f044d27fd32f4d350/transformed/constraintlayout-2.2.1/AndroidManifest.xml:5:5-44
+MERGED from [androidx.constraintlayout:constraintlayout:2.2.1] /home/booda/.gradle/caches/9.4.1/transforms/15a78bed6fa7c53f044d27fd32f4d350/transformed/constraintlayout-2.2.1/AndroidManifest.xml:5:5-44
+MERGED from [androidx.appcompat:appcompat-resources:1.7.1] /home/booda/.gradle/caches/9.4.1/transforms/df802632b5048b3682f53199dcce953a/transformed/appcompat-resources-1.7.1/AndroidManifest.xml:5:5-44
+MERGED from [androidx.appcompat:appcompat-resources:1.7.1] /home/booda/.gradle/caches/9.4.1/transforms/df802632b5048b3682f53199dcce953a/transformed/appcompat-resources-1.7.1/AndroidManifest.xml:5:5-44
+MERGED from [androidx.appcompat:appcompat:1.7.1] /home/booda/.gradle/caches/9.4.1/transforms/1507fda403605e4031d86af2af8ca2bb/transformed/appcompat-1.7.1/AndroidManifest.xml:5:5-44
+MERGED from [androidx.appcompat:appcompat:1.7.1] /home/booda/.gradle/caches/9.4.1/transforms/1507fda403605e4031d86af2af8ca2bb/transformed/appcompat-1.7.1/AndroidManifest.xml:5:5-44
+MERGED from [androidx.viewpager2:viewpager2:1.0.0] /home/booda/.gradle/caches/9.4.1/transforms/0910e036fd602db12af8fc221e72f221/transformed/viewpager2-1.0.0/AndroidManifest.xml:20:5-22:41
+MERGED from [androidx.viewpager2:viewpager2:1.0.0] /home/booda/.gradle/caches/9.4.1/transforms/0910e036fd602db12af8fc221e72f221/transformed/viewpager2-1.0.0/AndroidManifest.xml:20:5-22:41
+MERGED from [androidx.fragment:fragment:1.5.4] /home/booda/.gradle/caches/9.4.1/transforms/e32b6d8301b7eec85004b27454a8ffde/transformed/fragment-1.5.4/AndroidManifest.xml:20:5-22:41
+MERGED from [androidx.fragment:fragment:1.5.4] /home/booda/.gradle/caches/9.4.1/transforms/e32b6d8301b7eec85004b27454a8ffde/transformed/fragment-1.5.4/AndroidManifest.xml:20:5-22:41
+MERGED from [androidx.activity:activity:1.13.0] /home/booda/.gradle/caches/9.4.1/transforms/be4937fd0c8c9f7d90d32a01af317a28/transformed/activity-1.13.0/AndroidManifest.xml:20:5-44
+MERGED from [androidx.activity:activity:1.13.0] /home/booda/.gradle/caches/9.4.1/transforms/be4937fd0c8c9f7d90d32a01af317a28/transformed/activity-1.13.0/AndroidManifest.xml:20:5-44
+MERGED from [androidx.emoji2:emoji2-views-helper:1.3.0] /home/booda/.gradle/caches/9.4.1/transforms/ef90ff6507b5482e92b7155bcdbb2b6b/transformed/emoji2-views-helper-1.3.0/AndroidManifest.xml:5:5-44
+MERGED from [androidx.emoji2:emoji2-views-helper:1.3.0] /home/booda/.gradle/caches/9.4.1/transforms/ef90ff6507b5482e92b7155bcdbb2b6b/transformed/emoji2-views-helper-1.3.0/AndroidManifest.xml:5:5-44
+MERGED from [androidx.emoji2:emoji2:1.3.0] /home/booda/.gradle/caches/9.4.1/transforms/d60973033b5b76e692ec7896075f8d6e/transformed/emoji2-1.3.0/AndroidManifest.xml:21:5-44
+MERGED from [androidx.emoji2:emoji2:1.3.0] /home/booda/.gradle/caches/9.4.1/transforms/d60973033b5b76e692ec7896075f8d6e/transformed/emoji2-1.3.0/AndroidManifest.xml:21:5-44
+MERGED from [androidx.drawerlayout:drawerlayout:1.1.1] /home/booda/.gradle/caches/9.4.1/transforms/8126cd17ccbf2ad3307ac8e4489011da/transformed/drawerlayout-1.1.1/AndroidManifest.xml:20:5-22:41
+MERGED from [androidx.drawerlayout:drawerlayout:1.1.1] /home/booda/.gradle/caches/9.4.1/transforms/8126cd17ccbf2ad3307ac8e4489011da/transformed/drawerlayout-1.1.1/AndroidManifest.xml:20:5-22:41
+MERGED from [androidx.coordinatorlayout:coordinatorlayout:1.1.0] /home/booda/.gradle/caches/9.4.1/transforms/f938b2b5c93e64bf8e2aba1440547f19/transformed/coordinatorlayout-1.1.0/AndroidManifest.xml:20:5-22:41
+MERGED from [androidx.coordinatorlayout:coordinatorlayout:1.1.0] /home/booda/.gradle/caches/9.4.1/transforms/f938b2b5c93e64bf8e2aba1440547f19/transformed/coordinatorlayout-1.1.0/AndroidManifest.xml:20:5-22:41
+MERGED from [androidx.transition:transition:1.5.0] /home/booda/.gradle/caches/9.4.1/transforms/ad6ce655406de6d1ecd4cf13c8da5240/transformed/transition-1.5.0/AndroidManifest.xml:5:5-44
+MERGED from [androidx.transition:transition:1.5.0] /home/booda/.gradle/caches/9.4.1/transforms/ad6ce655406de6d1ecd4cf13c8da5240/transformed/transition-1.5.0/AndroidManifest.xml:5:5-44
+MERGED from [androidx.dynamicanimation:dynamicanimation:1.1.0] /home/booda/.gradle/caches/9.4.1/transforms/0fcb28f563ac9e58a75ee212a02d9548/transformed/dynamicanimation-1.1.0/AndroidManifest.xml:5:5-44
+MERGED from [androidx.dynamicanimation:dynamicanimation:1.1.0] /home/booda/.gradle/caches/9.4.1/transforms/0fcb28f563ac9e58a75ee212a02d9548/transformed/dynamicanimation-1.1.0/AndroidManifest.xml:5:5-44
+MERGED from [androidx.recyclerview:recyclerview:1.2.1] /home/booda/.gradle/caches/9.4.1/transforms/f79f38b3b7c7f05686368a008a24e04e/transformed/recyclerview-1.2.1/AndroidManifest.xml:20:5-22:41
+MERGED from [androidx.recyclerview:recyclerview:1.2.1] /home/booda/.gradle/caches/9.4.1/transforms/f79f38b3b7c7f05686368a008a24e04e/transformed/recyclerview-1.2.1/AndroidManifest.xml:20:5-22:41
+MERGED from [androidx.vectordrawable:vectordrawable-animated:1.1.0] /home/booda/.gradle/caches/9.4.1/transforms/5798ddb3112f2bb5a788ea68b9092722/transformed/vectordrawable-animated-1.1.0/AndroidManifest.xml:20:5-22:41
+MERGED from [androidx.vectordrawable:vectordrawable-animated:1.1.0] /home/booda/.gradle/caches/9.4.1/transforms/5798ddb3112f2bb5a788ea68b9092722/transformed/vectordrawable-animated-1.1.0/AndroidManifest.xml:20:5-22:41
+MERGED from [androidx.vectordrawable:vectordrawable:1.1.0] /home/booda/.gradle/caches/9.4.1/transforms/1287087ec7a95bf0a777435b880ae816/transformed/vectordrawable-1.1.0/AndroidManifest.xml:20:5-22:41
+MERGED from [androidx.vectordrawable:vectordrawable:1.1.0] /home/booda/.gradle/caches/9.4.1/transforms/1287087ec7a95bf0a777435b880ae816/transformed/vectordrawable-1.1.0/AndroidManifest.xml:20:5-22:41
+MERGED from [androidx.loader:loader:1.0.0] /home/booda/.gradle/caches/9.4.1/transforms/d6fcab0f6da2b73fafd9e93e132f14e9/transformed/loader-1.0.0/AndroidManifest.xml:20:5-44
+MERGED from [androidx.loader:loader:1.0.0] /home/booda/.gradle/caches/9.4.1/transforms/d6fcab0f6da2b73fafd9e93e132f14e9/transformed/loader-1.0.0/AndroidManifest.xml:20:5-44
+MERGED from [androidx.viewpager:viewpager:1.0.0] /home/booda/.gradle/caches/9.4.1/transforms/fae8401b44fcff7062904d57634b41ea/transformed/viewpager-1.0.0/AndroidManifest.xml:20:5-44
+MERGED from [androidx.viewpager:viewpager:1.0.0] /home/booda/.gradle/caches/9.4.1/transforms/fae8401b44fcff7062904d57634b41ea/transformed/viewpager-1.0.0/AndroidManifest.xml:20:5-44
+MERGED from [androidx.customview:customview:1.1.0] /home/booda/.gradle/caches/9.4.1/transforms/74a1c2cd02943b93af119719345907fc/transformed/customview-1.1.0/AndroidManifest.xml:20:5-22:41
+MERGED from [androidx.customview:customview:1.1.0] /home/booda/.gradle/caches/9.4.1/transforms/74a1c2cd02943b93af119719345907fc/transformed/customview-1.1.0/AndroidManifest.xml:20:5-22:41
+MERGED from [androidx.core:core:1.18.0] /home/booda/.gradle/caches/9.4.1/transforms/1bc6b5bd0762facdd86befd8be7bf5fb/transformed/core-1.18.0/AndroidManifest.xml:20:5-44
+MERGED from [androidx.core:core:1.18.0] /home/booda/.gradle/caches/9.4.1/transforms/1bc6b5bd0762facdd86befd8be7bf5fb/transformed/core-1.18.0/AndroidManifest.xml:20:5-44
+MERGED from [androidx.graphics:graphics-shapes-android:1.0.1] /home/booda/.gradle/caches/9.4.1/transforms/cc41f6f639d9c6a6f765949bcc0b052f/transformed/graphics-shapes-release/AndroidManifest.xml:5:5-44
+MERGED from [androidx.graphics:graphics-shapes-android:1.0.1] /home/booda/.gradle/caches/9.4.1/transforms/cc41f6f639d9c6a6f765949bcc0b052f/transformed/graphics-shapes-release/AndroidManifest.xml:5:5-44
+MERGED from [androidx.savedstate:savedstate:1.2.1] /home/booda/.gradle/caches/9.4.1/transforms/2854e14eb0ba7dc8e0539b706c0a3d3b/transformed/savedstate-1.2.1/AndroidManifest.xml:20:5-44
+MERGED from [androidx.savedstate:savedstate:1.2.1] /home/booda/.gradle/caches/9.4.1/transforms/2854e14eb0ba7dc8e0539b706c0a3d3b/transformed/savedstate-1.2.1/AndroidManifest.xml:20:5-44
+MERGED from [androidx.lifecycle:lifecycle-livedata:2.6.2] /home/booda/.gradle/caches/9.4.1/transforms/f9be7be85a5155747862286fe19ad183/transformed/lifecycle-livedata-2.6.2/AndroidManifest.xml:20:5-44
+MERGED from [androidx.lifecycle:lifecycle-livedata:2.6.2] /home/booda/.gradle/caches/9.4.1/transforms/f9be7be85a5155747862286fe19ad183/transformed/lifecycle-livedata-2.6.2/AndroidManifest.xml:20:5-44
+MERGED from [androidx.lifecycle:lifecycle-viewmodel:2.6.2] /home/booda/.gradle/caches/9.4.1/transforms/8d008a397ce1b9fd70141bfc8d641a2b/transformed/lifecycle-viewmodel-2.6.2/AndroidManifest.xml:20:5-44
+MERGED from [androidx.lifecycle:lifecycle-viewmodel:2.6.2] /home/booda/.gradle/caches/9.4.1/transforms/8d008a397ce1b9fd70141bfc8d641a2b/transformed/lifecycle-viewmodel-2.6.2/AndroidManifest.xml:20:5-44
+MERGED from [androidx.lifecycle:lifecycle-process:2.6.2] /home/booda/.gradle/caches/9.4.1/transforms/b6a95402dca7ddc42f3e41a6aad11f30/transformed/lifecycle-process-2.6.2/AndroidManifest.xml:21:5-44
+MERGED from [androidx.lifecycle:lifecycle-process:2.6.2] /home/booda/.gradle/caches/9.4.1/transforms/b6a95402dca7ddc42f3e41a6aad11f30/transformed/lifecycle-process-2.6.2/AndroidManifest.xml:21:5-44
+MERGED from [androidx.lifecycle:lifecycle-livedata-core:2.6.2] /home/booda/.gradle/caches/9.4.1/transforms/3128a5c94d418be3b41ff4bbcf4c1e5d/transformed/lifecycle-livedata-core-2.6.2/AndroidManifest.xml:20:5-44
+MERGED from [androidx.lifecycle:lifecycle-livedata-core:2.6.2] /home/booda/.gradle/caches/9.4.1/transforms/3128a5c94d418be3b41ff4bbcf4c1e5d/transformed/lifecycle-livedata-core-2.6.2/AndroidManifest.xml:20:5-44
+MERGED from [androidx.lifecycle:lifecycle-runtime:2.6.2] /home/booda/.gradle/caches/9.4.1/transforms/03ea91384b0eb30d9d16b6dc016c23b8/transformed/lifecycle-runtime-2.6.2/AndroidManifest.xml:5:5-44
+MERGED from [androidx.lifecycle:lifecycle-runtime:2.6.2] /home/booda/.gradle/caches/9.4.1/transforms/03ea91384b0eb30d9d16b6dc016c23b8/transformed/lifecycle-runtime-2.6.2/AndroidManifest.xml:5:5-44
+MERGED from [androidx.lifecycle:lifecycle-viewmodel-savedstate:2.6.2] /home/booda/.gradle/caches/9.4.1/transforms/1270a70cf1c005d9044dd22acae0478f/transformed/lifecycle-viewmodel-savedstate-2.6.2/AndroidManifest.xml:20:5-44
+MERGED from [androidx.lifecycle:lifecycle-viewmodel-savedstate:2.6.2] /home/booda/.gradle/caches/9.4.1/transforms/1270a70cf1c005d9044dd22acae0478f/transformed/lifecycle-viewmodel-savedstate-2.6.2/AndroidManifest.xml:20:5-44
+MERGED from [androidx.core:core-ktx:1.18.0] /home/booda/.gradle/caches/9.4.1/transforms/7401f3c78f924e84bc8b2f9b39ea8410/transformed/core-ktx-1.18.0/AndroidManifest.xml:5:5-44
+MERGED from [androidx.core:core-ktx:1.18.0] /home/booda/.gradle/caches/9.4.1/transforms/7401f3c78f924e84bc8b2f9b39ea8410/transformed/core-ktx-1.18.0/AndroidManifest.xml:5:5-44
+MERGED from [androidx.navigationevent:navigationevent-android:1.0.0] /home/booda/.gradle/caches/9.4.1/transforms/4cff2077070058c8dd96ccc95531ff31/transformed/navigationevent/AndroidManifest.xml:5:5-44
+MERGED from [androidx.navigationevent:navigationevent-android:1.0.0] /home/booda/.gradle/caches/9.4.1/transforms/4cff2077070058c8dd96ccc95531ff31/transformed/navigationevent/AndroidManifest.xml:5:5-44
+MERGED from [androidx.core:core-viewtree:1.0.0] /home/booda/.gradle/caches/9.4.1/transforms/be2581f5b71f08d4d29541a824bce2c3/transformed/core-viewtree-1.0.0/AndroidManifest.xml:5:5-44
+MERGED from [androidx.core:core-viewtree:1.0.0] /home/booda/.gradle/caches/9.4.1/transforms/be2581f5b71f08d4d29541a824bce2c3/transformed/core-viewtree-1.0.0/AndroidManifest.xml:5:5-44
+MERGED from [androidx.annotation:annotation-experimental:1.4.1] /home/booda/.gradle/caches/9.4.1/transforms/cc96acf1359efcf38b019163484c37d8/transformed/annotation-experimental-1.4.1/AndroidManifest.xml:5:5-44
+MERGED from [androidx.annotation:annotation-experimental:1.4.1] /home/booda/.gradle/caches/9.4.1/transforms/cc96acf1359efcf38b019163484c37d8/transformed/annotation-experimental-1.4.1/AndroidManifest.xml:5:5-44
+MERGED from [androidx.versionedparcelable:versionedparcelable:1.1.1] /home/booda/.gradle/caches/9.4.1/transforms/5cc184f603cf73e01d96ec700c4146e8/transformed/versionedparcelable-1.1.1/AndroidManifest.xml:20:5-22:41
+MERGED from [androidx.versionedparcelable:versionedparcelable:1.1.1] /home/booda/.gradle/caches/9.4.1/transforms/5cc184f603cf73e01d96ec700c4146e8/transformed/versionedparcelable-1.1.1/AndroidManifest.xml:20:5-22:41
+MERGED from [androidx.cursoradapter:cursoradapter:1.0.0] /home/booda/.gradle/caches/9.4.1/transforms/bea7e868b1cb5ad507d71272f2e757e1/transformed/cursoradapter-1.0.0/AndroidManifest.xml:20:5-44
+MERGED from [androidx.cursoradapter:cursoradapter:1.0.0] /home/booda/.gradle/caches/9.4.1/transforms/bea7e868b1cb5ad507d71272f2e757e1/transformed/cursoradapter-1.0.0/AndroidManifest.xml:20:5-44
+MERGED from [androidx.cardview:cardview:1.0.0] /home/booda/.gradle/caches/9.4.1/transforms/aab14aa2cc6f8e1080c4c1110a4e273b/transformed/cardview-1.0.0/AndroidManifest.xml:20:5-44
+MERGED from [androidx.cardview:cardview:1.0.0] /home/booda/.gradle/caches/9.4.1/transforms/aab14aa2cc6f8e1080c4c1110a4e273b/transformed/cardview-1.0.0/AndroidManifest.xml:20:5-44
+MERGED from [androidx.profileinstaller:profileinstaller:1.4.0] /home/booda/.gradle/caches/9.4.1/transforms/633e6460ada7db6befadd641088ef5f8/transformed/profileinstaller-1.4.0/AndroidManifest.xml:21:5-44
+MERGED from [androidx.profileinstaller:profileinstaller:1.4.0] /home/booda/.gradle/caches/9.4.1/transforms/633e6460ada7db6befadd641088ef5f8/transformed/profileinstaller-1.4.0/AndroidManifest.xml:21:5-44
+MERGED from [androidx.startup:startup-runtime:1.1.1] /home/booda/.gradle/caches/9.4.1/transforms/a2827008119d024f41b4769251f6e43f/transformed/startup-runtime-1.1.1/AndroidManifest.xml:21:5-23:41
+MERGED from [androidx.startup:startup-runtime:1.1.1] /home/booda/.gradle/caches/9.4.1/transforms/a2827008119d024f41b4769251f6e43f/transformed/startup-runtime-1.1.1/AndroidManifest.xml:21:5-23:41
+MERGED from [androidx.tracing:tracing:1.2.0] /home/booda/.gradle/caches/9.4.1/transforms/b6ca684186938dd0119dcd9e07de4191/transformed/tracing-1.2.0/AndroidManifest.xml:20:5-44
+MERGED from [androidx.tracing:tracing:1.2.0] /home/booda/.gradle/caches/9.4.1/transforms/b6ca684186938dd0119dcd9e07de4191/transformed/tracing-1.2.0/AndroidManifest.xml:20:5-44
+MERGED from [androidx.interpolator:interpolator:1.0.0] /home/booda/.gradle/caches/9.4.1/transforms/7edd9203a1409361c27f786641b04ab8/transformed/interpolator-1.0.0/AndroidManifest.xml:20:5-44
+MERGED from [androidx.interpolator:interpolator:1.0.0] /home/booda/.gradle/caches/9.4.1/transforms/7edd9203a1409361c27f786641b04ab8/transformed/interpolator-1.0.0/AndroidManifest.xml:20:5-44
+MERGED from [androidx.arch.core:core-runtime:2.2.0] /home/booda/.gradle/caches/9.4.1/transforms/9536ca92386409f0d18b6725a6616fb5/transformed/core-runtime-2.2.0/AndroidManifest.xml:20:5-44
+MERGED from [androidx.arch.core:core-runtime:2.2.0] /home/booda/.gradle/caches/9.4.1/transforms/9536ca92386409f0d18b6725a6616fb5/transformed/core-runtime-2.2.0/AndroidManifest.xml:20:5-44
+MERGED from [androidx.compose.runtime:runtime-annotation-android:1.9.0] /home/booda/.gradle/caches/9.4.1/transforms/f26f5ba451f0d0867337e593780c926a/transformed/runtime-annotation/AndroidManifest.xml:5:5-44
+MERGED from [androidx.compose.runtime:runtime-annotation-android:1.9.0] /home/booda/.gradle/caches/9.4.1/transforms/f26f5ba451f0d0867337e593780c926a/transformed/runtime-annotation/AndroidManifest.xml:5:5-44
+	android:targetSdkVersion
+		INJECTED from /home/booda/Documents/HW6_ContactApplication/app/src/main/AndroidManifest.xml
+	android:minSdkVersion
+		INJECTED from /home/booda/Documents/HW6_ContactApplication/app/src/main/AndroidManifest.xml
+provider#androidx.startup.InitializationProvider
+ADDED from [androidx.emoji2:emoji2:1.3.0] /home/booda/.gradle/caches/9.4.1/transforms/d60973033b5b76e692ec7896075f8d6e/transformed/emoji2-1.3.0/AndroidManifest.xml:24:9-32:20
+MERGED from [androidx.lifecycle:lifecycle-process:2.6.2] /home/booda/.gradle/caches/9.4.1/transforms/b6a95402dca7ddc42f3e41a6aad11f30/transformed/lifecycle-process-2.6.2/AndroidManifest.xml:24:9-32:20
+MERGED from [androidx.lifecycle:lifecycle-process:2.6.2] /home/booda/.gradle/caches/9.4.1/transforms/b6a95402dca7ddc42f3e41a6aad11f30/transformed/lifecycle-process-2.6.2/AndroidManifest.xml:24:9-32:20
+MERGED from [androidx.profileinstaller:profileinstaller:1.4.0] /home/booda/.gradle/caches/9.4.1/transforms/633e6460ada7db6befadd641088ef5f8/transformed/profileinstaller-1.4.0/AndroidManifest.xml:24:9-32:20
+MERGED from [androidx.profileinstaller:profileinstaller:1.4.0] /home/booda/.gradle/caches/9.4.1/transforms/633e6460ada7db6befadd641088ef5f8/transformed/profileinstaller-1.4.0/AndroidManifest.xml:24:9-32:20
+MERGED from [androidx.startup:startup-runtime:1.1.1] /home/booda/.gradle/caches/9.4.1/transforms/a2827008119d024f41b4769251f6e43f/transformed/startup-runtime-1.1.1/AndroidManifest.xml:26:9-30:34
+MERGED from [androidx.startup:startup-runtime:1.1.1] /home/booda/.gradle/caches/9.4.1/transforms/a2827008119d024f41b4769251f6e43f/transformed/startup-runtime-1.1.1/AndroidManifest.xml:26:9-30:34
+	tools:node
+		ADDED from [androidx.emoji2:emoji2:1.3.0] /home/booda/.gradle/caches/9.4.1/transforms/d60973033b5b76e692ec7896075f8d6e/transformed/emoji2-1.3.0/AndroidManifest.xml:28:13-31
+	android:authorities
+		ADDED from [androidx.emoji2:emoji2:1.3.0] /home/booda/.gradle/caches/9.4.1/transforms/d60973033b5b76e692ec7896075f8d6e/transformed/emoji2-1.3.0/AndroidManifest.xml:26:13-68
+	android:exported
+		ADDED from [androidx.emoji2:emoji2:1.3.0] /home/booda/.gradle/caches/9.4.1/transforms/d60973033b5b76e692ec7896075f8d6e/transformed/emoji2-1.3.0/AndroidManifest.xml:27:13-37
+	android:name
+		ADDED from [androidx.emoji2:emoji2:1.3.0] /home/booda/.gradle/caches/9.4.1/transforms/d60973033b5b76e692ec7896075f8d6e/transformed/emoji2-1.3.0/AndroidManifest.xml:25:13-67
+meta-data#androidx.emoji2.text.EmojiCompatInitializer
+ADDED from [androidx.emoji2:emoji2:1.3.0] /home/booda/.gradle/caches/9.4.1/transforms/d60973033b5b76e692ec7896075f8d6e/transformed/emoji2-1.3.0/AndroidManifest.xml:29:13-31:52
+	android:value
+		ADDED from [androidx.emoji2:emoji2:1.3.0] /home/booda/.gradle/caches/9.4.1/transforms/d60973033b5b76e692ec7896075f8d6e/transformed/emoji2-1.3.0/AndroidManifest.xml:31:17-49
+	android:name
+		ADDED from [androidx.emoji2:emoji2:1.3.0] /home/booda/.gradle/caches/9.4.1/transforms/d60973033b5b76e692ec7896075f8d6e/transformed/emoji2-1.3.0/AndroidManifest.xml:30:17-75
+permission#${applicationId}.DYNAMIC_RECEIVER_NOT_EXPORTED_PERMISSION
+ADDED from [androidx.core:core:1.18.0] /home/booda/.gradle/caches/9.4.1/transforms/1bc6b5bd0762facdd86befd8be7bf5fb/transformed/core-1.18.0/AndroidManifest.xml:22:5-24:47
+	android:protectionLevel
+		ADDED from [androidx.core:core:1.18.0] /home/booda/.gradle/caches/9.4.1/transforms/1bc6b5bd0762facdd86befd8be7bf5fb/transformed/core-1.18.0/AndroidManifest.xml:24:9-44
+	android:name
+		ADDED from [androidx.core:core:1.18.0] /home/booda/.gradle/caches/9.4.1/transforms/1bc6b5bd0762facdd86befd8be7bf5fb/transformed/core-1.18.0/AndroidManifest.xml:23:9-81
+permission#com.example.contactapplication.DYNAMIC_RECEIVER_NOT_EXPORTED_PERMISSION
+ADDED from [androidx.core:core:1.18.0] /home/booda/.gradle/caches/9.4.1/transforms/1bc6b5bd0762facdd86befd8be7bf5fb/transformed/core-1.18.0/AndroidManifest.xml:22:5-24:47
+	android:protectionLevel
+		ADDED from [androidx.core:core:1.18.0] /home/booda/.gradle/caches/9.4.1/transforms/1bc6b5bd0762facdd86befd8be7bf5fb/transformed/core-1.18.0/AndroidManifest.xml:24:9-44
+	android:name
+		ADDED from [androidx.core:core:1.18.0] /home/booda/.gradle/caches/9.4.1/transforms/1bc6b5bd0762facdd86befd8be7bf5fb/transformed/core-1.18.0/AndroidManifest.xml:23:9-81
+uses-permission#${applicationId}.DYNAMIC_RECEIVER_NOT_EXPORTED_PERMISSION
+ADDED from [androidx.core:core:1.18.0] /home/booda/.gradle/caches/9.4.1/transforms/1bc6b5bd0762facdd86befd8be7bf5fb/transformed/core-1.18.0/AndroidManifest.xml:26:5-97
+	android:name
+		ADDED from [androidx.core:core:1.18.0] /home/booda/.gradle/caches/9.4.1/transforms/1bc6b5bd0762facdd86befd8be7bf5fb/transformed/core-1.18.0/AndroidManifest.xml:26:22-94
+uses-permission#com.example.contactapplication.DYNAMIC_RECEIVER_NOT_EXPORTED_PERMISSION
+ADDED from [androidx.core:core:1.18.0] /home/booda/.gradle/caches/9.4.1/transforms/1bc6b5bd0762facdd86befd8be7bf5fb/transformed/core-1.18.0/AndroidManifest.xml:26:5-97
+	android:name
+		ADDED from [androidx.core:core:1.18.0] /home/booda/.gradle/caches/9.4.1/transforms/1bc6b5bd0762facdd86befd8be7bf5fb/transformed/core-1.18.0/AndroidManifest.xml:26:22-94
+meta-data#androidx.lifecycle.ProcessLifecycleInitializer
+ADDED from [androidx.lifecycle:lifecycle-process:2.6.2] /home/booda/.gradle/caches/9.4.1/transforms/b6a95402dca7ddc42f3e41a6aad11f30/transformed/lifecycle-process-2.6.2/AndroidManifest.xml:29:13-31:52
+	android:value
+		ADDED from [androidx.lifecycle:lifecycle-process:2.6.2] /home/booda/.gradle/caches/9.4.1/transforms/b6a95402dca7ddc42f3e41a6aad11f30/transformed/lifecycle-process-2.6.2/AndroidManifest.xml:31:17-49
+	android:name
+		ADDED from [androidx.lifecycle:lifecycle-process:2.6.2] /home/booda/.gradle/caches/9.4.1/transforms/b6a95402dca7ddc42f3e41a6aad11f30/transformed/lifecycle-process-2.6.2/AndroidManifest.xml:30:17-78
+meta-data#androidx.profileinstaller.ProfileInstallerInitializer
+ADDED from [androidx.profileinstaller:profileinstaller:1.4.0] /home/booda/.gradle/caches/9.4.1/transforms/633e6460ada7db6befadd641088ef5f8/transformed/profileinstaller-1.4.0/AndroidManifest.xml:29:13-31:52
+	android:value
+		ADDED from [androidx.profileinstaller:profileinstaller:1.4.0] /home/booda/.gradle/caches/9.4.1/transforms/633e6460ada7db6befadd641088ef5f8/transformed/profileinstaller-1.4.0/AndroidManifest.xml:31:17-49
+	android:name
+		ADDED from [androidx.profileinstaller:profileinstaller:1.4.0] /home/booda/.gradle/caches/9.4.1/transforms/633e6460ada7db6befadd641088ef5f8/transformed/profileinstaller-1.4.0/AndroidManifest.xml:30:17-85
+receiver#androidx.profileinstaller.ProfileInstallReceiver
+ADDED from [androidx.profileinstaller:profileinstaller:1.4.0] /home/booda/.gradle/caches/9.4.1/transforms/633e6460ada7db6befadd641088ef5f8/transformed/profileinstaller-1.4.0/AndroidManifest.xml:34:9-52:20
+	android:enabled
+		ADDED from [androidx.profileinstaller:profileinstaller:1.4.0] /home/booda/.gradle/caches/9.4.1/transforms/633e6460ada7db6befadd641088ef5f8/transformed/profileinstaller-1.4.0/AndroidManifest.xml:37:13-35
+	android:exported
+		ADDED from [androidx.profileinstaller:profileinstaller:1.4.0] /home/booda/.gradle/caches/9.4.1/transforms/633e6460ada7db6befadd641088ef5f8/transformed/profileinstaller-1.4.0/AndroidManifest.xml:38:13-36
+	android:permission
+		ADDED from [androidx.profileinstaller:profileinstaller:1.4.0] /home/booda/.gradle/caches/9.4.1/transforms/633e6460ada7db6befadd641088ef5f8/transformed/profileinstaller-1.4.0/AndroidManifest.xml:39:13-57
+	android:directBootAware
+		ADDED from [androidx.profileinstaller:profileinstaller:1.4.0] /home/booda/.gradle/caches/9.4.1/transforms/633e6460ada7db6befadd641088ef5f8/transformed/profileinstaller-1.4.0/AndroidManifest.xml:36:13-44
+	android:name
+		ADDED from [androidx.profileinstaller:profileinstaller:1.4.0] /home/booda/.gradle/caches/9.4.1/transforms/633e6460ada7db6befadd641088ef5f8/transformed/profileinstaller-1.4.0/AndroidManifest.xml:35:13-76
+intent-filter#action:name:androidx.profileinstaller.action.INSTALL_PROFILE
+ADDED from [androidx.profileinstaller:profileinstaller:1.4.0] /home/booda/.gradle/caches/9.4.1/transforms/633e6460ada7db6befadd641088ef5f8/transformed/profileinstaller-1.4.0/AndroidManifest.xml:40:13-42:29
+action#androidx.profileinstaller.action.INSTALL_PROFILE
+ADDED from [androidx.profileinstaller:profileinstaller:1.4.0] /home/booda/.gradle/caches/9.4.1/transforms/633e6460ada7db6befadd641088ef5f8/transformed/profileinstaller-1.4.0/AndroidManifest.xml:41:17-91
+	android:name
+		ADDED from [androidx.profileinstaller:profileinstaller:1.4.0] /home/booda/.gradle/caches/9.4.1/transforms/633e6460ada7db6befadd641088ef5f8/transformed/profileinstaller-1.4.0/AndroidManifest.xml:41:25-88
+intent-filter#action:name:androidx.profileinstaller.action.SKIP_FILE
+ADDED from [androidx.profileinstaller:profileinstaller:1.4.0] /home/booda/.gradle/caches/9.4.1/transforms/633e6460ada7db6befadd641088ef5f8/transformed/profileinstaller-1.4.0/AndroidManifest.xml:43:13-45:29
+action#androidx.profileinstaller.action.SKIP_FILE
+ADDED from [androidx.profileinstaller:profileinstaller:1.4.0] /home/booda/.gradle/caches/9.4.1/transforms/633e6460ada7db6befadd641088ef5f8/transformed/profileinstaller-1.4.0/AndroidManifest.xml:44:17-85
+	android:name
+		ADDED from [androidx.profileinstaller:profileinstaller:1.4.0] /home/booda/.gradle/caches/9.4.1/transforms/633e6460ada7db6befadd641088ef5f8/transformed/profileinstaller-1.4.0/AndroidManifest.xml:44:25-82
+intent-filter#action:name:androidx.profileinstaller.action.SAVE_PROFILE
+ADDED from [androidx.profileinstaller:profileinstaller:1.4.0] /home/booda/.gradle/caches/9.4.1/transforms/633e6460ada7db6befadd641088ef5f8/transformed/profileinstaller-1.4.0/AndroidManifest.xml:46:13-48:29
+action#androidx.profileinstaller.action.SAVE_PROFILE
+ADDED from [androidx.profileinstaller:profileinstaller:1.4.0] /home/booda/.gradle/caches/9.4.1/transforms/633e6460ada7db6befadd641088ef5f8/transformed/profileinstaller-1.4.0/AndroidManifest.xml:47:17-88
+	android:name
+		ADDED from [androidx.profileinstaller:profileinstaller:1.4.0] /home/booda/.gradle/caches/9.4.1/transforms/633e6460ada7db6befadd641088ef5f8/transformed/profileinstaller-1.4.0/AndroidManifest.xml:47:25-85
+intent-filter#action:name:androidx.profileinstaller.action.BENCHMARK_OPERATION
+ADDED from [androidx.profileinstaller:profileinstaller:1.4.0] /home/booda/.gradle/caches/9.4.1/transforms/633e6460ada7db6befadd641088ef5f8/transformed/profileinstaller-1.4.0/AndroidManifest.xml:49:13-51:29
+action#androidx.profileinstaller.action.BENCHMARK_OPERATION
+ADDED from [androidx.profileinstaller:profileinstaller:1.4.0] /home/booda/.gradle/caches/9.4.1/transforms/633e6460ada7db6befadd641088ef5f8/transformed/profileinstaller-1.4.0/AndroidManifest.xml:50:17-95
+	android:name
+		ADDED from [androidx.profileinstaller:profileinstaller:1.4.0] /home/booda/.gradle/caches/9.4.1/transforms/633e6460ada7db6befadd641088ef5f8/transformed/profileinstaller-1.4.0/AndroidManifest.xml:50:25-92

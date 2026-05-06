@@ -1,0 +1,30 @@
+[
+    {
+        "merged": "/home/booda/.gradle/daemon/9.4.1/com.example.contactapplication.app-debug-35:/layout_activity_update_contact.xml.flat",
+        "source": "/home/booda/.gradle/daemon/9.4.1/com.example.contactapplication.app-main-37:/layout/activity_update_contact.xml"
+    },
+    {
+        "merged": "/home/booda/.gradle/daemon/9.4.1/com.example.contactapplication.app-debug-35:/layout_activity_main.xml.flat",
+        "source": "/home/booda/.gradle/daemon/9.4.1/com.example.contactapplication.app-main-37:/layout/activity_main.xml"
+    },
+    {
+        "merged": "/home/booda/.gradle/daemon/9.4.1/com.example.contactapplication.app-debug-35:/xml_data_extraction_rules.xml.flat",
+        "source": "/home/booda/.gradle/daemon/9.4.1/com.example.contactapplication.app-main-37:/xml/data_extraction_rules.xml"
+    },
+    {
+        "merged": "/home/booda/.gradle/daemon/9.4.1/com.example.contactapplication.app-debug-35:/menu_option_menu.xml.flat",
+        "source": "/home/booda/.gradle/daemon/9.4.1/com.example.contactapplication.app-main-37:/menu/option_menu.xml"
+    },
+    {
+        "merged": "com.example.contactapplication.app-debug-35:/layout_activity_main.xml.flat",
+        "source": "com.example.contactapplication.app-main-37:/layout/activity_main.xml"
+    },
+    {
+        "merged": "/home/booda/.gradle/daemon/9.4.1/com.example.contactapplication.app-debug-35:/xml_backup_rules.xml.flat",
+        "source": "/home/booda/.gradle/daemon/9.4.1/com.example.contactapplication.app-main-37:/xml/backup_rules.xml"
+    },
+    {
+        "merged": "/home/booda/.gradle/daemon/9.4.1/com.example.contactapplication.app-debug-35:/layout_activity_new_contact.xml.flat",
+        "source": "/home/booda/.gradle/daemon/9.4.1/com.example.contactapplication.app-main-37:/layout/activity_new_contact.xml"
+    }
+]

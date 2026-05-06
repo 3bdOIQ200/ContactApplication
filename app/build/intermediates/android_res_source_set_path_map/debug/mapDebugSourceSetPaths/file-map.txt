@@ -1,0 +1,8 @@
+com.example.contactapplication.app-pngs-0 /home/booda/Documents/HW6_ContactApplication/app/build/generated/res/pngs/debug
+com.example.contactapplication.app-updated_navigation_xml-1 /home/booda/Documents/HW6_ContactApplication/app/build/generated/updated_navigation_xml/debug
+com.example.contactapplication.app-packageDebugResources-2 /home/booda/Documents/HW6_ContactApplication/app/build/intermediates/incremental/debug/packageDebugResources/merged.dir
+com.example.contactapplication.app-packageDebugResources-3 /home/booda/Documents/HW6_ContactApplication/app/build/intermediates/incremental/debug/packageDebugResources/stripped.dir
+com.example.contactapplication.app-debug-4 /home/booda/Documents/HW6_ContactApplication/app/build/intermediates/merged_res/debug/mergeDebugResources
+com.example.contactapplication.app-debug-5 /home/booda/Documents/HW6_ContactApplication/app/src/debug/res
+com.example.contactapplication.app-main-6 /home/booda/Documents/HW6_ContactApplication/app/src/main/res
+gradleHome-0 /home/booda/.gradle
